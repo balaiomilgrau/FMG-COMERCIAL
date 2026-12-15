@@ -1,0 +1,1685 @@
+[
+ {
+  "arquivo": "swish_whoosh_large.mp3",
+  "nome_capcut": "swish_whoosh (large)",
+  "usos": 218,
+  "usos_recentes_120d": 47,
+  "projetos": 104,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.8,
+  "eventos": {
+   "corte": 107,
+   "transicao": 39,
+   "overlay": 18,
+   "inicio": 16
+  },
+  "offset_mediano": -0.13,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "pop_tapping_the_mouth_with_a_hand.mp3",
+  "nome_capcut": "pop! (tapping the mouth with a hand)",
+  "usos": 166,
+  "usos_recentes_120d": 29,
+  "projetos": 43,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.37,
+  "eventos": {
+   "corte": 92,
+   "overlay": 26,
+   "texto_entra": 24,
+   "solto": 10
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "click_camera_shutter_sound_single_shot.mp3",
+  "nome_capcut": "click (camera shutter sound single shot)",
+  "usos": 147,
+  "usos_recentes_120d": 100,
+  "projetos": 20,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.3,
+  "eventos": {
+   "corte": 63,
+   "overlay": 43,
+   "texto_entra": 21,
+   "solto": 9
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "ding.mp3",
+  "nome_capcut": "Ding",
+  "usos": 90,
+  "usos_recentes_120d": 18,
+  "projetos": 51,
+  "vol_mediano": 0.49,
+  "dur_cortada_mediana": 3.4,
+  "eventos": {
+   "solto": 52,
+   "corte": 12,
+   "inicio": 9,
+   "texto_entra": 7
+  },
+  "offset_mediano": -0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "glitch_sound_that_matches_the_sound_logo.mp3",
+  "nome_capcut": "Glitch sound that matches the sound logo",
+  "usos": 41,
+  "usos_recentes_120d": 18,
+  "projetos": 24,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.63,
+  "eventos": {
+   "transicao": 17,
+   "corte": 15,
+   "fala": 3,
+   "efeito": 3
+  },
+  "offset_mediano": -0.18,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "bass_impact_shudon_01.mp3",
+  "nome_capcut": "(Bass impact) Shudon _01",
+  "usos": 20,
+  "usos_recentes_120d": 13,
+  "projetos": 8,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.57,
+  "eventos": {
+   "solto": 13,
+   "corte": 5,
+   "texto_sai": 2
+  },
+  "offset_mediano": -0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "money_coin_cash_register_shop_accounting.mp3",
+  "nome_capcut": "Money, coin, cash register, shop, accounting 1",
+  "usos": 18,
+  "usos_recentes_120d": 7,
+  "projetos": 16,
+  "vol_mediano": 0.57,
+  "dur_cortada_mediana": 0.9,
+  "eventos": {
+   "solto": 6,
+   "corte": 4,
+   "texto_entra": 3,
+   "overlay": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "projector_sound.mp3",
+  "nome_capcut": "Projector sound",
+  "usos": 18,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 0.4,
+  "dur_cortada_mediana": 5.23,
+  "eventos": {
+   "solto": 12,
+   "corte": 5,
+   "efeito": 1
+  },
+  "offset_mediano": -0.25,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sudawn_sfx_that_makes_the_title_stand_ou.mp3",
+  "nome_capcut": "Sudawn! !! SFX that makes the title stand out",
+  "usos": 17,
+  "usos_recentes_120d": 17,
+  "projetos": 11,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.33,
+  "eventos": {
+   "transicao": 5,
+   "corte": 4,
+   "solto": 4,
+   "fala": 2
+  },
+  "offset_mediano": -0.37,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "camera_flash_sound.mp3",
+  "nome_capcut": "Camera flash sound",
+  "usos": 15,
+  "usos_recentes_120d": 15,
+  "projetos": 11,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 6.47,
+  "eventos": {
+   "corte": 6,
+   "transicao": 3,
+   "texto_sai": 2,
+   "solto": 1
+  },
+  "offset_mediano": -0.28,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "pop_sound_to_open_the_lid_stopper_cap_hi.mp3",
+  "nome_capcut": "Pop. Sound to open the lid, stopper, cap (high)",
+  "usos": 15,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.17,
+  "eventos": {
+   "texto_entra": 9,
+   "corte": 5,
+   "overlay": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "whoosh_sound_effect_that_feels_unpleasan.mp3",
+  "nome_capcut": "Whoosh sound effect that feels unpleasant",
+  "usos": 11,
+  "usos_recentes_120d": 10,
+  "projetos": 10,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.5,
+  "eventos": {
+   "solto": 5,
+   "zoom_kf": 2,
+   "corte": 2,
+   "overlay": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "whoosh_movie_10.mp3",
+  "nome_capcut": "Whoosh movie 10",
+  "usos": 10,
+  "usos_recentes_120d": 0,
+  "projetos": 7,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.1,
+  "eventos": {
+   "solto": 6,
+   "corte": 3,
+   "zoom_kf": 1
+  },
+  "offset_mediano": -0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "impact.mp3",
+  "nome_capcut": "Impact",
+  "usos": 9,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.37,
+  "eventos": {
+   "solto": 9
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "buon_whoosh_movie_7.mp3",
+  "nome_capcut": "Buon (Whoosh movie) 7",
+  "usos": 8,
+  "usos_recentes_120d": 1,
+  "projetos": 6,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.67,
+  "eventos": {
+   "solto": 7,
+   "corte": 1
+  },
+  "offset_mediano": 0.17,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "wind_noise_whoosh.mp3",
+  "nome_capcut": "wind noise_whoosh",
+  "usos": 7,
+  "usos_recentes_120d": 0,
+  "projetos": 6,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.13,
+  "eventos": {
+   "solto": 6,
+   "corte": 1
+  },
+  "offset_mediano": -0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "4.mp3",
+  "nome_capcut": "鼠标单击4",
+  "usos": 7,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.17,
+  "eventos": {
+   "overlay": 4,
+   "corte": 3
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "car_racing_sound.mp3",
+  "nome_capcut": "Car Racing Sound",
+  "usos": 6,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.49,
+  "dur_cortada_mediana": 1.85,
+  "eventos": {
+   "corte": 5,
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "short_whoosh_2.mp3",
+  "nome_capcut": "Short Whoosh 2",
+  "usos": 6,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.83,
+  "eventos": {
+   "solto": 4,
+   "corte": 1,
+   "transicao": 1
+  },
+  "offset_mediano": -0.37,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "paper.mp3",
+  "nome_capcut": "Paper",
+  "usos": 5,
+  "usos_recentes_120d": 2,
+  "projetos": 5,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.8,
+  "eventos": {
+   "corte": 3,
+   "solto": 1,
+   "transicao": 1
+  },
+  "offset_mediano": -0.4,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "buon_whoosh_movie_17.mp3",
+  "nome_capcut": "Buon (Whoosh movie) 17",
+  "usos": 5,
+  "usos_recentes_120d": 0,
+  "projetos": 4,
+  "vol_mediano": 1,
+  "dur_cortada_mediana": 2.7,
+  "eventos": {
+   "overlay": 2,
+   "solto": 2,
+   "texto_entra": 1
+  },
+  "offset_mediano": -0.4,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "vine_boom_mp3.mp3",
+  "nome_capcut": "vine-boom.mp3",
+  "usos": 4,
+  "usos_recentes_120d": 4,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.33,
+  "eventos": {
+   "corte": 3,
+   "inicio": 1
+  },
+  "offset_mediano": -0.08,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "mostrar_magia.mp3",
+  "nome_capcut": "Mostrar magia",
+  "usos": 4,
+  "usos_recentes_120d": 1,
+  "projetos": 4,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.03,
+  "eventos": {
+   "solto": 2,
+   "texto_entra": 1,
+   "fala": 1
+  },
+  "offset_mediano": -0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "impact_shoon.mp3",
+  "nome_capcut": "[Impact] Shoon! ! !",
+  "usos": 4,
+  "usos_recentes_120d": 3,
+  "projetos": 4,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.03,
+  "eventos": {
+   "transicao": 1,
+   "solto": 1,
+   "corte": 1,
+   "overlay": 1
+  },
+  "offset_mediano": -0.4,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "shu_bun_whoosh_diving_sound.mp3",
+  "nome_capcut": "Shu, Bun whoosh diving sound",
+  "usos": 4,
+  "usos_recentes_120d": 4,
+  "projetos": 4,
+  "vol_mediano": 0.76,
+  "dur_cortada_mediana": 4.23,
+  "eventos": {
+   "fala": 2,
+   "solto": 1,
+   "overlay": 1
+  },
+  "offset_mediano": -0.33,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "resposta_errada.mp3",
+  "nome_capcut": "Resposta errada",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.4,
+  "eventos": {
+   "corte": 1,
+   "texto_entra": 1,
+   "solto": 1,
+   "overlay": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "fuwa_short_wind_noise_swipe_etc.mp3",
+  "nome_capcut": "Fuwa: short wind noise: swipe etc",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.87,
+  "eventos": {
+   "corte": 3,
+   "solto": 1
+  },
+  "offset_mediano": -0.17,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "woosh_de_lembranca.mp3",
+  "nome_capcut": "Woosh de lembrança",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 0.81,
+  "dur_cortada_mediana": 3.17,
+  "eventos": {
+   "corte": 3,
+   "overlay": 1
+  },
+  "offset_mediano": -0.2,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sound_effect_8_wav.wav",
+  "nome_capcut": "sound effect 8.wav",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 0.63,
+  "dur_cortada_mediana": 2.68,
+  "eventos": {
+   "corte": 2,
+   "solto": 1,
+   "fala": 1
+  },
+  "offset_mediano": -0.33,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "hugh_falling_sound.mp3",
+  "nome_capcut": "Hugh Falling sound",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.03,
+  "eventos": {
+   "solto": 2,
+   "overlay": 1,
+   "corte": 1
+  },
+  "offset_mediano": 0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "glitter_dream_magic_fairy_harp_2.mp3",
+  "nome_capcut": "Glitter Dream Magic Fairy Harp 2",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.67,
+  "dur_cortada_mediana": 1.63,
+  "eventos": {
+   "solto": 3,
+   "transicao": 1
+  },
+  "offset_mediano": -0.33,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "trovao_curto.mp3",
+  "nome_capcut": "Trovão (curto)",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.87,
+  "eventos": {
+   "solto": 2,
+   "transicao": 1,
+   "corte": 1
+  },
+  "offset_mediano": -0.27,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "correct_sound_pirone_standard.mp3",
+  "nome_capcut": "Correct sound pirone (standard)",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.67,
+  "dur_cortada_mediana": 1.17,
+  "eventos": {
+   "solto": 4
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "trailer_impact_sound_like_a_movie_ad.mp3",
+  "nome_capcut": "Trailer Impact sound like a movie ad",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 4,
+  "vol_mediano": 0.64,
+  "dur_cortada_mediana": 6.03,
+  "eventos": {
+   "solto": 4
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "crowd_wall_street_01_morning.mp3",
+  "nome_capcut": "Crowd_Wall Street_01 (morning)",
+  "usos": 4,
+  "usos_recentes_120d": 0,
+  "projetos": 4,
+  "vol_mediano": 0.85,
+  "dur_cortada_mediana": 4.42,
+  "eventos": {
+   "corte": 2,
+   "efeito": 2
+  },
+  "offset_mediano": -0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sundon_impact_sound.mp3",
+  "nome_capcut": "Sundon: Impact sound",
+  "usos": 3,
+  "usos_recentes_120d": 1,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 6.47,
+  "eventos": {
+   "corte": 2,
+   "transicao": 1
+  },
+  "offset_mediano": -0.43,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "arghh.mp3",
+  "nome_capcut": "Arghh",
+  "usos": 3,
+  "usos_recentes_120d": 3,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.8,
+  "eventos": {
+   "corte": 2,
+   "efeito": 1
+  },
+  "offset_mediano": -0.03,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "funny_funk.mp3",
+  "nome_capcut": "Funny Funk",
+  "usos": 3,
+  "usos_recentes_120d": 3,
+  "projetos": 2,
+  "vol_mediano": 0.11,
+  "dur_cortada_mediana": 5.57,
+  "eventos": {
+   "inicio": 2,
+   "solto": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "passing_over_the_plane_close_distance.mp3",
+  "nome_capcut": "Passing over the plane (close distance)",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.97,
+  "eventos": {
+   "solto": 1,
+   "corte": 1,
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "buon_whoosh_movie_14.mp3",
+  "nome_capcut": "Buon (Whoosh movie) 14",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.7,
+  "eventos": {
+   "solto": 1,
+   "efeito": 1,
+   "corte": 1
+  },
+  "offset_mediano": 0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "impact_sound_003_shudon.mp3",
+  "nome_capcut": "Impact sound 003 (shudon)",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 0.5,
+  "dur_cortada_mediana": 7.77,
+  "eventos": {
+   "solto": 1,
+   "efeito": 1,
+   "inicio": 1
+  },
+  "offset_mediano": 0.13,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "resposta_correta.mp3",
+  "nome_capcut": "Resposta correta",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.14,
+  "dur_cortada_mediana": 0.83,
+  "eventos": {
+   "solto": 2,
+   "corte": 1
+  },
+  "offset_mediano": -0.43,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "woosh_wind_4.mp3",
+  "nome_capcut": "Woosh Wind_4",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.62,
+  "dur_cortada_mediana": 2.97,
+  "eventos": {
+   "fala": 2,
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "money_chakin.mp3",
+  "nome_capcut": "Money Chakin",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.87,
+  "eventos": {
+   "solto": 3
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "for_movie_picture_action_suspense.mp3",
+  "nome_capcut": "For movie / picture / action / suspense",
+  "usos": 3,
+  "usos_recentes_120d": 0,
+  "projetos": 3,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.73,
+  "eventos": {
+   "inicio": 2,
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "beep_short.mp3",
+  "nome_capcut": "Beep (short)",
+  "usos": 2,
+  "usos_recentes_120d": 2,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.7,
+  "eventos": {
+   "corte": 2
+  },
+  "offset_mediano": -0.08,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "fire_magic_bow.mp3",
+  "nome_capcut": "Fire magic (Bow!)",
+  "usos": 2,
+  "usos_recentes_120d": 2,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.03,
+  "eventos": {
+   "corte": 1,
+   "transicao": 1
+  },
+  "offset_mediano": -0.35,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "crackling_and_the_sound_of_fire_burning_.mp3",
+  "nome_capcut": "Crackling and the sound of fire burning (long)",
+  "usos": 2,
+  "usos_recentes_120d": 1,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.9,
+  "eventos": {
+   "corte": 1,
+   "transicao": 1
+  },
+  "offset_mediano": -0.25,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sound_effect_dj_stop_gingerningasoundeff.mp3",
+  "nome_capcut": "Sound Effect - DJ Stop - GingerNingaSoundEffects (youtube).mp3",
+  "usos": 2,
+  "usos_recentes_120d": 1,
+  "projetos": 2,
+  "vol_mediano": 0.72,
+  "dur_cortada_mediana": 1.9,
+  "eventos": {
+   "solto": 1,
+   "overlay": 1
+  },
+  "offset_mediano": -0.37,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "the_sound_of_a_wind_that_feels_cold.mp3",
+  "nome_capcut": "The sound of a wind that feels cold",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.7,
+  "dur_cortada_mediana": 3.05,
+  "eventos": {
+   "inicio": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "mouse_single_click_2.mp3",
+  "nome_capcut": "Mouse single click 2",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 5.5,
+  "dur_cortada_mediana": 0.37,
+  "eventos": {
+   "solto": 2
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "80s_suspense.mp3",
+  "nome_capcut": "80s Suspense",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.67,
+  "dur_cortada_mediana": 3.26,
+  "eventos": {
+   "solto": 1,
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "swish.mp3",
+  "nome_capcut": "Swish",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.67,
+  "dur_cortada_mediana": 0.43,
+  "eventos": {
+   "corte": 1,
+   "overlay": 1
+  },
+  "offset_mediano": -0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "cinematic_fx_where_thrill_approaches.mp3",
+  "nome_capcut": "CINEMATIC FX where thrill approaches",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.55,
+  "dur_cortada_mediana": 7.33,
+  "eventos": {
+   "solto": 2
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "ocean_waves_beach_coast_environmental_so.mp3",
+  "nome_capcut": "Ocean Waves Beach Coast Environmental Sounds of Seagulls 21",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 5.25,
+  "eventos": {
+   "corte": 1,
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "rain.mp3",
+  "nome_capcut": "rain",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.13,
+  "eventos": {
+   "texto_entra": 1,
+   "transicao": 1
+  },
+  "offset_mediano": 0.23,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "soft_rain.mp3",
+  "nome_capcut": "Soft Rain",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.15,
+  "eventos": {
+   "inicio": 1,
+   "transicao": 1
+  },
+  "offset_mediano": 0.05,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "zuzazaza_movie_noise_glitch_87.mp3",
+  "nome_capcut": "Zuzazaza Movie Noise Glitch 87",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.8,
+  "eventos": {
+   "fala": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "finger_snap_finger_patchon_reverberation.mp3",
+  "nome_capcut": "Finger snap finger patchon reverberation",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 3.12,
+  "dur_cortada_mediana": 1.43,
+  "eventos": {
+   "corte": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "car_horn_with_reverb.mp3",
+  "nome_capcut": "Car horn with reverb",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.67,
+  "eventos": {
+   "inicio": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sudone_impact_attack_impact.mp3",
+  "nome_capcut": "Sudone / Impact / Attack / Impact",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.53,
+  "eventos": {
+   "overlay": 2
+  },
+  "offset_mediano": 0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "buon_whoosh_movie_1.mp3",
+  "nome_capcut": "Buon (Whoosh movie) 1",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.37,
+  "eventos": {
+   "solto": 2
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "passaros_cantando_a_beira_do_riacho.mp3",
+  "nome_capcut": "Pássaros Cantando a Beira do Riacho",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 6.43,
+  "eventos": {
+   "inicio": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "water_bubble_underwater_diving_sinking_d.mp3",
+  "nome_capcut": "Water / Bubble / Underwater / Diving / Sinking / Dive / Sea",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.2,
+  "eventos": {
+   "fala": 2
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "beeper_self_regulating_sound_03.mp3",
+  "nome_capcut": "Beeper (self-regulating sound) 03",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 2,
+  "vol_mediano": 0.54,
+  "dur_cortada_mediana": 0.6,
+  "eventos": {
+   "corte": 2
+  },
+  "offset_mediano": -0.17,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "ideal_for_directing_wind_strong_wind_sto.mp3",
+  "nome_capcut": "Ideal for directing wind / strong wind / storm / tornado! Loop possible",
+  "usos": 2,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.87,
+  "eventos": {
+   "inicio": 1,
+   "solto": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "beep_2_segundos.mp3",
+  "nome_capcut": "Beep (2 segundos)",
+  "usos": 1,
+  "usos_recentes_120d": 1,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.6,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "boboo_low_incorrect_answer_error.mp3",
+  "nome_capcut": "Boboo (low) [incorrect answer, error]",
+  "usos": 1,
+  "usos_recentes_120d": 1,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.6,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "ascendingwhistles_crt057904.mp3",
+  "nome_capcut": "AscendingWhistles CRT057904",
+  "usos": 1,
+  "usos_recentes_120d": 1,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.03,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "buon_whoosh_movie_16.mp3",
+  "nome_capcut": "Buon (Whoosh movie) 16",
+  "usos": 1,
+  "usos_recentes_120d": 1,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.67,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "notificacao_de_curtida_seguimento_ding.mp3",
+  "nome_capcut": "Notificação de curtida/seguimento, ding",
+  "usos": 1,
+  "usos_recentes_120d": 1,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.0,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sfx.mp3",
+  "nome_capcut": "科技变形金刚组装声",
+  "usos": 1,
+  "usos_recentes_120d": 1,
+  "projetos": 1,
+  "vol_mediano": 0.34,
+  "dur_cortada_mediana": 1.73,
+  "eventos": {
+   "fala": 1
+  },
+  "offset_mediano": -0.13,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "alien_moans.mp3",
+  "nome_capcut": "Alien moans",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.34,
+  "dur_cortada_mediana": 2.93,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "cinematic_title_scene.mp3",
+  "nome_capcut": "CINEMATIC title scene",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.29,
+  "dur_cortada_mediana": 5.37,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sound_effect_correct_answer_good.mp3",
+  "nome_capcut": "[Sound effect] Correct answer good!",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.7,
+  "eventos": {
+   "texto_entra": 1
+  },
+  "offset_mediano": -0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "forest_nature_birds_environmental_sound.mp3",
+  "nome_capcut": "Forest / Nature / Birds / Environmental Sound",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 7.87,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.27,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "jijijiji_sound_effect_at_the_time_of_ele.mp3",
+  "nome_capcut": "Jijijiji! Sound effect at the time of electric shock",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.34,
+  "dur_cortada_mediana": 0.7,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.17,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "cinematic_impact_sound_91.mp3",
+  "nome_capcut": "[Cinematic] Impact sound_91",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.0,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.07,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "trovao_e_relampago.mp3",
+  "nome_capcut": "Trovão e relâmpago",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.51,
+  "dur_cortada_mediana": 3.57,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "passaros_na_floresta.mp3",
+  "nome_capcut": "Pássaros na Floresta",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 7.13,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "a_passenger_plane_lands_on_the_runway_no.mp3",
+  "nome_capcut": "A passenger plane lands on the runway (normal passenger plane)",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.37,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "bass_impact.mp3",
+  "nome_capcut": "Bass impact",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 2.47,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "scary.mp3",
+  "nome_capcut": "scary",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.37,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.03,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "magic_reveal.mp3",
+  "nome_capcut": "Magic reveal",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1,
+  "dur_cortada_mediana": 2.03,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "swoosh.mp3",
+  "nome_capcut": "Swoosh",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1,
+  "dur_cortada_mediana": 0.4,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "batida_de_coracao.mp3",
+  "nome_capcut": "Batida de coração",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.41,
+  "dur_cortada_mediana": 1.28,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "aplauso.mp3",
+  "nome_capcut": "Aplauso",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.62,
+  "dur_cortada_mediana": 4.2,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "jump_poyo.mp3",
+  "nome_capcut": "Jump (Poyo)",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.5,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "boing2.mp3",
+  "nome_capcut": "口弦琴Boing2",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.53,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "simple_slide_whistle_sound.mp3",
+  "nome_capcut": "Simple slide whistle sound",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 0.57,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "whoosh_badminton_racket_swing_d.mp3",
+  "nome_capcut": "\"whoosh\" (Badminton racket swing) D",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 2.88,
+  "dur_cortada_mediana": 0.4,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "venom_transforming_sound_effect_mp3.mp3",
+  "nome_capcut": "Venom transforming sound effect.mp3",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.47,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.13,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "dentes_tremulos.mp3",
+  "nome_capcut": "Dentes trêmulos",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 3.43,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "shotgun_gunshot.mp3",
+  "nome_capcut": "Shotgun gunshot",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.55,
+  "dur_cortada_mediana": 2.73,
+  "eventos": {
+   "fala": 1
+  },
+  "offset_mediano": -0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "fire.mp3",
+  "nome_capcut": "fire",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.26,
+  "dur_cortada_mediana": 4.43,
+  "eventos": {
+   "overlay": 1
+  },
+  "offset_mediano": 0.1,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "chuva_no_mar_com_vento.mp3",
+  "nome_capcut": "Chuva no Mar Com Vento",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.31,
+  "dur_cortada_mediana": 6.43,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sound_of_cannon_dawn_for_war_or_war.mp3",
+  "nome_capcut": "Sound of cannon Dawn! For war or war",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.43,
+  "dur_cortada_mediana": 5.07,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "car_engine_start_sound.mp3",
+  "nome_capcut": "Car engine start sound.",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.43,
+  "dur_cortada_mediana": 4.23,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "sfx_2.mp3",
+  "nome_capcut": "汽车发动机启动",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.5,
+  "dur_cortada_mediana": 6.57,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "south_park_guitar_transition_strums_coll.mp3",
+  "nome_capcut": "south-park-guitar-transition-strums-collection-mp3cut.mp3",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.03,
+  "dur_cortada_mediana": 2.8,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "bus_departure_recorded_from_outside_the_.mp3",
+  "nome_capcut": "Bus departure (recorded from outside the car)",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.62,
+  "dur_cortada_mediana": 2.17,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "environmental_sounds_of_the_main_street.mp3",
+  "nome_capcut": "Environmental sounds of the main street",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.31,
+  "dur_cortada_mediana": 6.7,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "monster_growl_4_reverb.mp3",
+  "nome_capcut": "Monster growl 4 reverb",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.62,
+  "dur_cortada_mediana": 4.4,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "wind_environmental_sound_slightly_strong.mp3",
+  "nome_capcut": "Wind (environmental sound) _Slightly stronger_000",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.4,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "hot_crackling_baking.mp3",
+  "nome_capcut": "Hot crackling (baking)",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.87,
+  "eventos": {
+   "transicao": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "light_rain.mp3",
+  "nome_capcut": "Light Rain",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 4.4,
+  "eventos": {
+   "transicao": 1
+  },
+  "offset_mediano": -0.43,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "war_and_guns.mp3",
+  "nome_capcut": "War and Guns",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 5.5,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "car_pass_by_street_near_intersection.mp3",
+  "nome_capcut": "Car pass by, Street, Near intersection",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.48,
+  "dur_cortada_mediana": 5.5,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "fan_a_certain_famous_infiltration_game_s.mp3",
+  "nome_capcut": "fan\"! 』\\ A certain famous infiltration game style alert sound",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.26,
+  "dur_cortada_mediana": 1.6,
+  "eventos": {
+   "inicio": 1
+  },
+  "offset_mediano": 0.0,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "suspense_trailer_teaser.mp3",
+  "nome_capcut": "Suspense Trailer Teaser",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 1.0,
+  "dur_cortada_mediana": 1.67,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "suspense_horror_jingle.mp3",
+  "nome_capcut": "Suspense, horror jingle",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.31,
+  "dur_cortada_mediana": 2.57,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "woosh.mp3",
+  "nome_capcut": "Woosh",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.41,
+  "dur_cortada_mediana": 0.4,
+  "eventos": {
+   "corte": 1
+  },
+  "offset_mediano": -0.13,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "buon_whoosh_movie_5.mp3",
+  "nome_capcut": "Buon (Whoosh movie) 5",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.36,
+  "dur_cortada_mediana": 2.27,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ },
+ {
+  "arquivo": "riser_01.mp3",
+  "nome_capcut": "RISER_01",
+  "usos": 1,
+  "usos_recentes_120d": 0,
+  "projetos": 1,
+  "vol_mediano": 0.07,
+  "dur_cortada_mediana": 4.1,
+  "eventos": {
+   "solto": 1
+  },
+  "offset_mediano": null,
+  "achado_no_pc": true
+ }
+]

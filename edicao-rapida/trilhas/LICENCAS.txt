@@ -1,0 +1,3 @@
+Trilhas Pixabay (Pixabay Content License: uso comercial livre, sem atribuição).
+funk_breakbeat_happy_cook_AlexGuz_pixabay.mp3 = 'Funk & Breakbeat (Upbeat Advertising Happy Cook)' - AlexGuz - https://pixabay.com/music/search/upbeat%20funk/
+funk_pixabay_61f198cd2b.mp3 = funk da mesma busca (Pixabay)

@@ -1,0 +1,301 @@
+{
+ "_leia": "Exemplo real: Atacado Litoral, Operacao Fim de Ano V2 (14/12/2026). Trocar srcs, edl, textos, titulo, musica pelo job novo. acervo = pasta em FMG Acervo Clientes (logo fixa e CTA animado saem dela; sem CTA usa cartela.linhas por fim_dur s).",
+ "acervo": "atacado-litoral",
+ "nome": "ATACADO_OPERACAO_FIM_DE_ANO",
+ "cliente": "Atacado Litoral",
+ "titulo": "OPERAÇÃO FIM DE ANO|JÁ COMEÇOU!",
+ "musica": "C:/Users/Floripa Mil Grau/OpenBot/Shared/FMG Edicao Rapida/trilhas/funk_breakbeat_happy_cook_AlexGuz_pixabay.mp3",
+ "musica_vol": 0.11,
+ "musica_ini": 2.0,
+ "duck": 0.65,
+ "srcs": {
+  "5439": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5439.MOV",
+  "5440": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5440.MOV",
+  "5441": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5441.MOV",
+  "5442": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5442.MOV",
+  "5445": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5445.MOV",
+  "5446": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5446.MOV",
+  "5447": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5447.MOV",
+  "5448": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5448.MOV",
+  "5449": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5449.MOV",
+  "5451": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5451.MOV",
+  "5452": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5452.MOV",
+  "5457": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5457.MOV",
+  "5419": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5419.MOV",
+  "5420": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5420.MOV",
+  "5422": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5422.MOV",
+  "5423": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5423.MOV",
+  "5426": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5426.MOV",
+  "5430": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5430.MOV",
+  "5443": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5443.MOV",
+  "5450": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5450.MOV",
+  "5463": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5463.MOV",
+  "5468": "C:/Users/Floripa Mil Grau/Documents/MIL GRAU/CLIENTES/ATACADO LITORAL/2026-12/REELS OPERAÇÃO FIM DE ANO (ROTEIRO 06)/01 BRUTOS/IMG_5468.MOV"
+ },
+ "corr": {
+  "dispara!": "Dixpara!",
+  "Dispara!": "Dixpara!"
+ },
+ "destaques": [
+  "dezembro",
+  "churrasco",
+  "papel",
+  "detergente",
+  "variedade",
+  "Atacado",
+  "festas"
+ ],
+ "edl": [
+  {
+   "k": "acao",
+   "src": "5439",
+   "ini": 1.2,
+   "fim": 4.0,
+   "tag": "gancho",
+   "vol": 0.0
+  },
+  {
+   "k": "fala",
+   "src": "5440",
+   "ini": 0.25,
+   "fim": 7.85,
+   "tag": "c1"
+  },
+  {
+   "k": "fala",
+   "src": "5441",
+   "ini": 1.0,
+   "fim": 10.15,
+   "tag": "c2",
+   "camadas": [
+    {
+     "src": "5430",
+     "ini": 0.0,
+     "ate": 2.3
+    },
+    {
+     "rosto": true,
+     "ate": 3.7
+    },
+    {
+     "src": "5451",
+     "ini": 1.6,
+     "ate": 4.55
+    },
+    {
+     "src": "5420",
+     "ini": 5.4,
+     "ate": 5.45
+    },
+    {
+     "src": "5423",
+     "ini": 0.6,
+     "ate": 6.4
+    },
+    {
+     "src": "5422",
+     "ini": 6.0,
+     "ate": 7.65
+    },
+    {
+     "rosto": true
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5442",
+   "ini": 0.95,
+   "fim": 5.35,
+   "tag": "c3a",
+   "camadas": [
+    {
+     "src": "5442",
+     "ini": 1.0,
+     "ate": 2.9
+    },
+    {
+     "src": "5446",
+     "ini": 3.0,
+     "ate": 3.6
+    },
+    {
+     "src": "5450",
+     "ini": 2.2
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5442",
+   "ini": 5.45,
+   "fim": 9.78,
+   "tag": "c3b",
+   "camadas": [
+    {
+     "src": "5445",
+     "ini": 0.5,
+     "ate": 6.55
+    },
+    {
+     "src": "5443",
+     "ini": 0.0,
+     "ate": 7.62
+    },
+    {
+     "src": "5463",
+     "ini": 2.2,
+     "ate": 8.55
+    },
+    {
+     "src": "5452",
+     "ini": 2.5
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5447",
+   "ini": 1.05,
+   "fim": 4.5,
+   "tag": "c4a",
+   "camadas": [
+    {
+     "src": "5448",
+     "ini": 2.4,
+     "ate": 2.55
+    },
+    {
+     "src": "5468",
+     "ini": 1.6,
+     "ate": 3.7
+    },
+    {
+     "src": "5419",
+     "ini": 9.6
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5447",
+   "ini": 4.65,
+   "fim": 5.55,
+   "tag": "c4b",
+   "camadas": [
+    {
+     "src": "5449",
+     "ini": 1.2
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5447",
+   "ini": 5.6,
+   "fim": 9.7,
+   "tag": "c4c",
+   "camadas": [
+    {
+     "src": "5426",
+     "ini": 6.0,
+     "ate": 6.6
+    },
+    {
+     "src": "5451",
+     "ini": 3.0,
+     "ate": 8.4
+    },
+    {
+     "src": "5420",
+     "ini": 10.2
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5447",
+   "ini": 9.72,
+   "fim": 11.45,
+   "tag": "c4d",
+   "camadas": [
+    {
+     "src": "5452",
+     "ini": 5.0
+    }
+   ]
+  },
+  {
+   "k": "fala",
+   "src": "5457",
+   "ini": 0.3,
+   "fim": 8.1,
+   "tag": "c5",
+   "camadas": [
+    {
+     "rosto": true,
+     "ate": 6.6
+    },
+    {
+     "src": "5457",
+     "ini": 6.6,
+     "vel": 0.45
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "notif",
+   "t": 0.35,
+   "t_sai": 3.3,
+   "de": "Família",
+   "emoji": "🍖",
+   "msg": "Vai ter churrasco domingo!",
+   "y": 760
+  },
+  {
+   "tipo": "notif",
+   "t": 0.95,
+   "t_sai": 3.45,
+   "de": "Condomínio",
+   "emoji": "🏢",
+   "msg": "O salão do condomínio está reservado!",
+   "y": 960
+  },
+  {
+   "tipo": "notif",
+   "t": 1.55,
+   "t_sai": 3.6,
+   "de": "Firma",
+   "emoji": "💼",
+   "msg": "A confraternização da empresa está chegando!",
+   "y": 1180
+  },
+  {
+   "tipo": "impacto",
+   "tag": "c4c",
+   "chave": "Atacado",
+   "txt": "TUDO EM UM SÓ LUGAR",
+   "emoji": "🛒",
+   "y": 350,
+   "tam": 70,
+   "caixa": true,
+   "dur": 2.0,
+   "revelacao": true
+  },
+  {
+   "tipo": "impacto",
+   "tag": "c5",
+   "chave": "bobeira",
+   "txt": "DEZEMBRO NÃO ESPERA",
+   "emoji": "🎄",
+   "y": 350,
+   "tam": 70,
+   "dur": 1.8,
+   "punch": true
+  }
+ ],
+ "esconde_legenda_no_impacto": false,
+ "musica_cta": 0.42
+}
