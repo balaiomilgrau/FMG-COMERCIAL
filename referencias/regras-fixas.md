@@ -1,0 +1,80 @@
+# Regras fixas (nunca mudam)
+
+Fonte: correções do André até 12/12/2026 (nota 15 do FMG Feeling). Se algo aqui brigar com o card do cliente, **o card manda no conteúdo**; estas regras mandam na forma.
+
+## Princípio
+Vídeo e carrossel **gostosos de consumir**: pouca informação na tela, só o essencial, foco em retenção. Gancho primeiro, produto depois.
+
+## Título e barra azul
+- Título **sempre em cima** (~8,5% do topo), desde o quadro 0, e **SÓ NA RETENÇÃO: sai aos ~5 s. NUNCA o vídeo inteiro** (regra do André, cobrada 2x em 12/2026; `TITULO_SEG` no `fmg_edit.py`).
+- Barra azul FMG: texto **100% branco**, **Gotham Black ITÁLICA** (o time prefere Gotham; Integral CF saiu em 14/12/2026), **sem sombra**, centralizado, 2 linhas curtas em CAPS.
+- **NUNCA o @floripamilgrau embaixo da barra.**
+- Gerador pronto: `python "Shared\FMG Edicao Rapida\fmg_titulo.py" "LINHA 1|LINHA 2" saida.png` (ou `--titulo` no `fmg_edit.py`).
+- **3 estilos de título de vídeo** (`--titulo-estilo` no `fmg_edit.py` ou `--estilo` no `fmg_titulo.py`); sugerir sempre um, com motivo, junto da pergunta do estilo de edição:
+  - `azul` (padrão): barra azul acima.
+  - `vermelha` (**padrão fixo do André, 14/12/2026, sempre assim**): faixa vermelha (#FA0503) **de parede a parede** (largura toda do vídeo), **Gotham Black ITÁLICA**, branca, **sem contorno e sem sombra**, CAPS, centralizada, 2 linhas, mesmo topo. Só o vermelho encosta na borda: o **texto** fica com 10% de margem de cada lado. Pra urgência/notícia/alerta. Nunca Impact.
+  - `amarela`: Bangers amarelo (#FFE500) com contorno preto, sem barra. Pra meme/zoeira.
+  - Os 3 saem só nos ~5 s de retenção; o `fmg_qc.py` confere margem e saída de qualquer um (`--titulo-estilo`).
+- Título é gancho, não descrição. Fraco: "DRINK AUTÊNTICO MANEZINHO". Aprovado: "CRIAMOS UM NOVO DRINK MANEZINHO".
+
+## ⚠️ MARGEM DO TÍTULO (regra do André, inegociável)
+**Todo título, em qualquer peça, fica com no mínimo 10% de margem de cada lado.** Vale pra barra azul do vídeo, faixa de capa de carrossel e qualquer texto de título.
+
+| Formato | Margem mínima de cada lado | Largura máxima do título | Topo do título |
+|---|---|---|---|
+| Reel 1080x1920 | 108 px | 864 px | ~163 px (8,5%) |
+| Reel 1440x2560 | 144 px | 1152 px | ~218 px (8,5%) |
+| Carrossel 1080x1440 | 108 px | 864 px | igual ao modelo do `montar.py` |
+
+Como cumprir sem pensar:
+1. **Gerar** a barra sempre pelo `fmg_titulo.py` (ou `--titulo` no `fmg_edit.py`). Ele já sai com 10% de cada lado, centralizado. **Nunca** esticar, redimensionar nem reposicionar a barra na mão ou no CapCut.
+2. **Texto longo não alarga a barra:** a fonte diminui sozinha. Se ficou pequena demais pra ler, **encurta o título** (2 linhas curtas), não mexe na margem.
+3. **Logo fixa no topo** (ex.: Atacado): a logo fica no lugar dela e a barra desce pra baixo, com folga (o boneco não encosta na logo). Nunca encolher a margem pra caber os dois.
+4. **Conferir sempre** no vídeo exportado: `python "Shared\FMG Edicao Rapida\fmg_titulo.py" --conferir quadro.png` tem que dar **OK**. O `fmg_edit.py` já faz isso sozinho e grava `margem_titulo` no relatório; se der "FORA DA MARGEM", não entrega.
+5. Barra feita por outro caminho (modo 4, carrossel, CapCut): exportar um quadro e medir do mesmo jeito. Faixa vermelha o conferidor não lê: medir no olho com guia (linha a 10% de cada lado).
+
+## Área segura do Instagram
+- IG corta ~5% de cada lado. Por isso a margem do título é 10% (folga em cima do corte).
+- Legenda, logo, chips e selos: nada a menos de 8–12% da borda; longe da coluna de ícones (direita) e do rodapé (nome/descrição).
+
+## Legenda falada (vídeo)
+- ⚠️ **POSIÇÃO (regra do André, inegociável): NUNCA no meio da tela.** Embaixo, na altura do peito/camiseta de quem fala: **centro em ~74% da altura**, aceito 70–78% (1080x1920 ≈ 1420 px; 1440x2560 ≈ 1895 px). Gerar pelo `fmg_edit.py` (constante `LEGENDA_CENTRO`) e conferir com `fmg_qc.py`, que reprova fora da faixa.
+- Bangers, **amarelo com contorno escuro**, 2–3 palavras por vez, escrita do jeito que ele fala (pra, tá, tô).
+- Fiel à fala. Palavra duvidosa: conferir com o modelo maior; manezês na dúvida, perguntar.
+- Não cobrir rosto nem produto (ajusta um pouco dentro da faixa 70–78%; nunca sobe pro meio).
+
+## Gírias
+- **Dixpara** e **Ixpia** sempre com X. Escrever **"seu"**, nunca "seo". **NUNCA "parça".**
+- Só o manezês de `girias-manezes.md` + "raça".
+- **Nunca ofender o espectador**: xingamento de brincadeira (istepô, tanso, mazanza) só pra personagem ou situação. Se a fala xinga o público, corta.
+
+## Ritmo e som (vídeo)
+- **Jump cuts secos** entre palavras, nunca no meio da palavra; tirar respiro e pausa.
+- 1º take segura o gancho ~3,5 s; depois takes de 2–3 s.
+- **Todo vídeo leva trilha e SFX.** Trilha baixa sob a voz (ducking), **até o fim**, variar a música a cada vídeo.
+- SFX com o feeling do André (raio-x de 649 projetos CapCut, ver `sfx-feeling.md`): **toda troca de cena** (whoosh −0,2 s; pop/clique na volta) e **todo texto/foto que pula** (pop; clique de câmera na foto) levam SFX; jump cut/punch-in com pop/clique quando o último está a ~1,6 s; ding na palavra-chave; caixa no preço; riser −0,4 s + impacto na revelação. **Nenhum buraco > 3,5 s sem SFX se tiver corte ali.** Densidade dele: 12–23/min (publi cheia de chips até ~30). Biblioteca: `Shared\FMG Edicao Rapida\sfx` (+ `sfx\capcut\`, 114 SFX). Motor: `fmg_sfx.py`.
+- Volume final −14,5 LUFS. Sem silêncio no fechamento.
+
+## Cor
+- iPhone vem em HDR (HLG). Sempre tone mapping com **npl=600** (já embutido nos scripts). Conferir brilho médio contra uma edição aprovada.
+
+## Bebida alcoólica
+- Aviso "BEBA COM MODERAÇÃO. VENDA PROIBIDA PARA MENORES DE 18 ANOS." **só nos 5 primeiros segundos**, no rodapé (vídeo: `--alcool`). Carrossel: no último slide e na legenda.
+
+## Fotos e imagens
+- Ver `regra-imagens.md`. Material de divulgação do próprio cliente: liberado, crédito "Foto: <cliente>/Divulgação".
+- Foto com dono sem ligação com o cliente: não usar, **nunca recriar com IA**. Sem IA de figura pública ou de produto real.
+- Pesquisa de foto/dado: delegar ao ZLATAN.
+- Carrossel de confronto/jogo = pôster (recortes grandes, VS amarelo na faixa azul inclinada, pílula de data). Mapa = zoom no bairro com pino. Preço = card com ícones. Fotos nítidas, atuais, sem repetir a da capa.
+
+## Logo do cliente
+- Cópia **pixel a pixel** do arquivo oficial. Nunca redesenhar.
+- **Atacado Litoral** (regra do André, pra sempre): logo **absolutamente idêntica** aos projetos aprovados: tarja branca (logo vermelha + "Atacado Litoral"), **topo à direita dentro das margens**, o vídeo todo. Em 1440x2560: tarja x 681–1335, y 157–274. Arquivo: `Shared\FMG Acervo Clientes\atacado-litoral\logo_overlay_1440x2560.png` (tela cheia, sobrepõe em 0,0). O `fmg_edit.py --cliente "Atacado Litoral"` aplica sozinho; com `--titulo` a barra desce pra baixo da tarja.
+- Cliente novo com logo fixa: recortar dos vídeos aprovados (mediana de vários quadros + máscara), salvar overlay de tela cheia no acervo e registrar em `LOGOS_FIXAS` no `fmg_edit.py`.
+
+## Segurança
+- Downloads: só ler ou copiar (projetos do CapCut apontam pra lá).
+- Trello: só leitura. Instagram/Facebook: nunca na conta pessoal do André.
+- Não publicar, não mandar pro cliente.
+
+- **Bruto de gesticulação = sem som do bruto (André, 12/12/2026, "nunca nunca mesmo").** Antes de cortar, ver se os takes têm fala pra câmera ou se são só gesticulação pra narrar depois (conversa solta, contagem, ambiente). Se forem de gesticulação, o som do bruto NUNCA entra: nem voz, nem ambiente, nem legenda dessas falas. Sem narração enviada, a peça sai com trilha + SFX + textos (`SEM_SOM_BRUTO = True` no editar.py da elaborada).
