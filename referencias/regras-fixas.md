@@ -44,6 +44,7 @@ Como cumprir sem pensar:
 - Bangers, **amarelo com contorno escuro**, 2–3 palavras por vez, escrita do jeito que ele fala (pra, tá, tô).
 - Fiel à fala. Palavra duvidosa: conferir com o modelo maior; manezês na dúvida, perguntar.
 - Não cobrir rosto nem produto (ajusta um pouco dentro da faixa 70–78%; nunca sobe pro meio).
+- **Porcentagem sempre com símbolo**: "50%", "0%". Nunca "POR CENTO" (regra do André, 15/12/2026).
 
 ## Mascarado FMG (regra do André, pro resto da vida)
 - A máscara é a **marca do FMG**. Quem usa é sempre **"o mascarado"**, **NUNCA "anônimo"** (título, texto, legenda, nome de arquivo).
@@ -58,6 +59,8 @@ Como cumprir sem pensar:
 - **Jump cuts secos** entre palavras, nunca no meio da palavra; tirar respiro e pausa.
 - 1º take segura o gancho ~3,5 s; depois takes de 2–3 s.
 - **Todo vídeo leva trilha e SFX.** Trilha **bem abaixo da voz** (no elaborado `musica_vol` ~0,11 + `duck` ~0,65; a voz tem que sobrar), **até o fim**, variar a música a cada vídeo.
+- **Aproveitar TODAS as falas de atuação** dos brutos (só bastidor fica de fora). Trecho longo sem voz = falta fala (regra do André, 15/12/2026).
+- **Bruto sem fala pra câmera** = take de gesticulação pra narração depois: o som do bruto (ambiente, conversa) **nunca entra**. Sem narração enviada, sai só trilha + SFX + texto.
 - **Nunca mostrar o personagem se preparando**: todo take entra depois que a atuação começa (conferir quadro a quadro).
 - **Takes do roteiro**: cada item da coluna "Imagem" do roteiro aparece, passando em camadas sob a fala (~1–1,5 s cada).
 - **Frase na tela só se for muito boa** (1–2 por vídeo) e **sempre em cima, na área do título**, nunca no meio da imagem.
@@ -74,7 +77,15 @@ Como cumprir sem pensar:
 - Ver `regra-imagens.md`. Material de divulgação do próprio cliente: liberado, crédito "Foto: <cliente>/Divulgação".
 - Foto com dono sem ligação com o cliente: não usar, **nunca recriar com IA**. Sem IA de figura pública ou de produto real.
 - Pesquisa de foto/dado: delegar ao ZLATAN.
+- **NUNCA take horizontal encaixado no vertical com borda/fundo borrado** (ex.: vídeo oficial da marca em 16:9 com blur em cima e embaixo). Regra do André, 15/12/2026, pro resto da vida. Cobrir com take REAL do produto (ex.: o carro na loja, do acervo), em vertical cheio. Se só existir material horizontal, cortar em 9:16 cheio ou pedir take ao André.
 - Carrossel de confronto/jogo = pôster (recortes grandes, VS amarelo na faixa azul inclinada, pílula de data). Mapa = zoom no bairro com pino. Preço = card com ícones. Fotos nítidas, atuais, sem repetir a da capa.
+
+## Cenas com IA (reel de retenção, aprendizado Koerich "O Natal chegou em Floripa", 15/12/2026)
+- **Lugar real de Floripa, nunca genérico** (regra do André): ponto que o manezinho reconhece (Ponte Hercílio Luz, Beira-Mar Norte, Lagoa vista do Mirante, Joaquina...). Na cena da loja, usar a **fachada real do cliente** (foto do acervo) como referência.
+- **Área do título livre** (regra do André): enquanto o título está na tela (~5 s), nada importante (personagem, trenó, produto) entra no terço de cima. Já pedir isso no prompt da imagem ("upper third only clean sky") e conferir os quadros do vídeo com uma guia em 25% da altura.
+- Fluxo: imagem no Higgsfield Nano Banana Pro (9:16, 2K, 4 por vez) → André aprova → vídeo no Seedance 2.5 (5 s, 9:16, 1080p, áudio off), prompt em inglês "@Image 1 is the first frame...", 1 movimento de câmera, "one continuous take, no cuts" (skill `prompts-de-vi-deo-seedance`).
+- Rodapé discreto: "imagens ilustrativas geradas por IA".
+- Narração do comercial: o André grava. Abertura amarra a cena IA com a marca em manezês (ex.: "Se tem Natal em Floripa, o Papai Noel tem parada no Koerich, né, mô quirido!") e depois vem a oferta.
 
 ## Logo do cliente
 - Cópia **pixel a pixel** do arquivo oficial. Nunca redesenhar.
