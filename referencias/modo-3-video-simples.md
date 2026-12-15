@@ -13,7 +13,7 @@ python fmg_edit.py --brutos "<01 BRUTOS>" --cliente "<Cliente>" --saida "<02 PRO
    - Sem `--musica`, sorteia uma de `trilhas\` (Pixabay, uso comercial livre). Pra música própria (Dazaranha etc.), passar o arquivo.
    - SFX entram sozinhos pelo `fmg_sfx.py` (feeling do André: pop+vine-boom no gancho, whoosh na entrada de B-roll, pop/clique na volta e nos punch-ins, clique em cada B-roll novo, ding nas palavras de `--destaques "zero,promo"` + nome do cliente, caixa no preço, tapa-buraco). `--sem-sfx` desliga. Regras: `sfx-feeling.md`.
    - `--alcool` = aviso +18 nos 5 primeiros segundos.
-   - `--vinheta final.mp4` cola cartela no fim.
+   - `--vinheta final.mp4` cola cartela no fim. Padrão: `--vinheta "Shared\FMG Acervo Clientes\<cliente>\cta_final_motion_1080x1920.mp4"` (CTA animado do cliente; sem ele, criar no Higgsfield, ver `regras-fixas.md`).
 4. **Ler** `<NOME>_plano_de_corte.txt`: o que entrou, o que saiu e por quê. Fala do público xingada, bastidor, falso começo: tem que estar em DESCARTADO.
 5. **Conferir**: `python fmg_conferir.py --saida "<02 PROJETO>" --nome <NOME> [--ref edicao_aprovada.mp4]`. Gera transcrição do final, folha de contato e brilho contra a referência.
 6. **Corrigir rápido** (reusa cache, ~30 s):
